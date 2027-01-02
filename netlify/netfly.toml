@@ -1,0 +1,4 @@
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Link = "<data:text/css,iframe%23nl-badge-frame%7Bdisplay%3Anone%20!important%3B%7D>; rel=stylesheet"
